@@ -1,10 +1,17 @@
-# STS2 Mod Collection — Arknights Skins
+<p align="center">中文 | <a href="README.en.md">English</a></p>
 
-《杀戮尖塔 2》(Slay the Spire 2) 的皮肤模组合集，把原版角色模型与部分美术资源替换为《明日方舟》角色。
+<p align="center">
+  <a href="https://store.steampowered.com/app/2868840"><img src="https://img.shields.io/badge/Game-Slay%20the%20Spire%202-B3202E" alt="Game"></a>
+  <a href="https://godotengine.org"><img src="https://img.shields.io/badge/Godot-4.5%20%28.NET%29-478CBF?logo=godotengine&amp;logoColor=white" alt="Godot"></a>
+  <a href="https://esotericsoftware.com"><img src="https://img.shields.io/badge/Spine-3.8.75%20%2F%204.2.x-FF7A00" alt="Spine"></a>
+</p>
 
-本仓库是**制作工程**（Godot 工程 + Spine 源文件），不是可直接使用的 release。想直接玩的请走创意工坊。
+《杀戮尖塔 2》Steam 创意工坊模组合集「何忆卫」及其他独立模组，包含原始 Godot 工程与 Spine 资源。
 
-- 作者：星见千夜 @Bilibili
+合集内素材来源于多个作品，具体见下方清单。
+
+本仓库是**制作工程**（Godot 工程 + Spine 源文件），不是可直接使用的 release。想直接玩的可以前往 [创意工坊](https://steamcommunity.com/profiles/76561199036683806/myworkshopfiles/?appid=2868840)，也可以在 [Releases](https://github.com/HoshimiSenya/sts2-mod-hyw/releases) 页面自行下载安装。
+
 - 引擎：Godot **4.5** (.NET / Mono)，渲染后端 Forward Plus
 
 ---
@@ -34,19 +41,19 @@ Project/
 
 ## 模组清单
 
-| # | Godot 工程目录 | 模组 ID / Spine 目录 | 游戏内名称 | 角色 | 版本 |
+| # | Godot 工程目录 | 模组 ID / Spine 目录 | 游戏内名称 | 素材来源 | 版本 |
 |---|---|---|---|---|---|
-| 1 | `defect-skin-goldenglow-summerflowers` | `DefectSkin_Goldenglow_SummerFlowers` | 【故障机器人皮肤】澄闪（夏卉） | 故障机器人 | 0.5.0 |
-| 2 | `fool-skin-naiyu` | `FoolSkin_Naiyu` / *（无 Spine 源）* | 【愚者皮肤】奶愚 | 愚者 | 0.1.0 |
-| 3 | `fool-skin-tocka` | `FoolSkin_Tocka` | 【愚者皮肤】冻河 | 愚者 | 0.2.0 |
-| 4 | `ironclad-skin-erii` | `IroncladSkin_Erii` | 【铁甲战士皮肤】绘梨衣 | 铁甲战士 | 0.1.0 |
-| 5 | `ironclad-skin-talulah` | `IroncladSkin_Talulah` | 【铁甲战士皮肤】塔露拉 | 铁甲战士 | 0.8.0 |
-| 6 | `ironclad-skin-talulah-fighter` | `IroncladSkin_Talulah_Fighter` | 【铁甲战士皮肤】塔露拉（斗士） | 铁甲战士 | 0.5.0 |
-| 7 | `ironclad-skin-talulah-operator` | `IroncladSkin_Talulah_Operator` | 【铁甲战士皮肤】塔露拉（干员） | 铁甲战士 | 0.3.0 |
-| 8 | `necro-skin-scene-unseenterrain` | `NecroSkin_Scene_UnseenTerrain` | 【亡灵契约师皮肤】稀音（新地形） | 亡灵契约师 | 0.4.0 |
-| 9 | `regent-skin-rosmontis-anairydream` | `RegentSkin_Rosmontis_AnAiryDream` | 【储君皮肤】迷迭香（轻盈一梦） | 储君 | 0.6.0 |
-| 10 | `silent-skin-cantabile` | `SilentSkin_Cantabile` | 【静默猎手皮肤】晓歌 | 静默猎手 | 0.5.0 |
-| 11 | `silent-skin-typhon` | `SilentSkin_Typhon` | 【静默猎手皮肤】提丰 | 静默猎手 | 0.2.0 |
+| 1 | `defect-skin-goldenglow-summerflowers` | `DefectSkin_Goldenglow_SummerFlowers` | 【故障机器人皮肤】澄闪（夏卉） | 明日方舟 | 0.5.0 |
+| 2 | `fool-skin-naiyu` | `FoolSkin_Naiyu` / *（无 Spine 源）* | 【愚者皮肤】奶愚 | 奶蛙 | 0.1.0 |
+| 3 | `fool-skin-tocka` | `FoolSkin_Tocka` | 【愚者皮肤】冻河 | 明日方舟 | 0.2.0 |
+| 4 | `ironclad-skin-erii` | `IroncladSkin_Erii` | 【铁甲战士皮肤】绘梨衣 | 卡塞尔之门 | 0.1.0 |
+| 5 | `ironclad-skin-talulah` | `IroncladSkin_Talulah` | 【铁甲战士皮肤】塔露拉 | 明日方舟 | 0.8.0 |
+| 6 | `ironclad-skin-talulah-fighter` | `IroncladSkin_Talulah_Fighter` | 【铁甲战士皮肤】塔露拉（斗士） | 明日方舟 | 0.5.0 |
+| 7 | `ironclad-skin-talulah-operator` | `IroncladSkin_Talulah_Operator` | 【铁甲战士皮肤】塔露拉（干员） | 明日方舟 | 0.3.0 |
+| 8 | `necro-skin-scene-unseenterrain` | `NecroSkin_Scene_UnseenTerrain` | 【亡灵契约师皮肤】稀音（新地形） | 明日方舟 | 0.4.0 |
+| 9 | `regent-skin-rosmontis-anairydream` | `RegentSkin_Rosmontis_AnAiryDream` | 【储君皮肤】迷迭香（轻盈一梦） | 明日方舟 | 0.6.0 |
+| 10 | `silent-skin-cantabile` | `SilentSkin_Cantabile` | 【静默猎手皮肤】晓歌 | 明日方舟 | 0.5.0 |
+| 11 | `silent-skin-typhon` | `SilentSkin_Typhon` | 【静默猎手皮肤】提丰 | 明日方舟 | 0.2.0 |
 
 模组 ID 同时是游戏 `mods/` 下的目录名，以及 `.pck` / `.json` 的文件名前缀。
 
@@ -56,37 +63,38 @@ Project/
 
 ## 构建前必须知道的事
 
-### 1. 需要自备游戏程序集（本仓库不含）
-
-各工程的 `.tscn` 通过 `ext_resource type="Script"` 引用 `res://src/Core/Nodes/**.cs`，这些脚本是 **GDRE 从游戏 `sts2.dll` 反编译**得到的。
-
-`src/` 下的 C# 源码属于 `MegaCrit.Sts2.*` 命名空间，是游戏本体程序集的产物，**本仓库随附这些 .cs 仅为让 Godot 编辑器能正确挂载场景脚本**。它们全部列在各工程的 `export_presets.cfg` → `export_filter="exclude"` 排除名单里，**不会被打进 `.pck`**。
-
-编译或深入修改请自行准备：
-
-```
-<游戏安装目录>/data_sts2_windows_x86_64/sts2.dll       # 程序集
-<游戏安装目录>/data_sts2_windows_x86_64/sts2.xml       # XML 文档注释（查 API 用）
-```
-
-用 GDRE Tools（Godot RE Tools）自行反编译即可重新生成 `src/` 下的脚本。
-
-### 2. 需要自装 spine-godot GDExtension
+### 1. 需要自装 spine-godot GDExtension
 
 仓库**不含** `spine_godot_extension.gdextension`。游戏本体自带 `libspine_godot.windows.template_release.x86_64.dll`，但 Godot 编辑器打开本工程时仍需可用的 spine-godot 插件，否则 `.skel` / `.atlas` 导入会失败（报 `Failed to find gdextension libraries for plugin res://bin/spine_godot_extension.gdextension`）。
 
-### 3. `.godot/` 不在仓库里，首次打开需重新导入
+### 2. Spine 版本需要转换
 
-本仓库通过 `.gitignore` 排除了所有 `.godot/` 目录（原本占 149 MiB）。首次用 Godot 打开某个工程时会重新导入资源，耗时属正常现象。
+**两处目录里的 Spine 资源不是同一个版本**，这是修改美术资源时最容易踩的坑：
 
-### 4. 部分工程脚本为占位文件
+| 位置 | Spine 版本 | 说明 |
+|---|---|---|
+| `spine/**.spine` | **3.8.75** | 可编辑的源工程，用 Spine 3.8.75 打开 |
+| `godot/**.skel` `**.atlas` | **4.2.x**（多为 4.2.00） | 运行时数据，必须与游戏内置的 spine-godot 扩展匹配 |
 
-以下两个工程的 `src/**.cs` 全部为 **1 字节空文件**（GDRE 导出时未生成内容）：
+游戏使用的 Spine 运行时是 **4.2.x**，所以完整流程是：
+
+```
+Spine 3.8.75 编辑 .spine 工程  →  导出 .skel / .atlas
+    →  转换到 4.2.x  →  放入 godot 工程使用
+```
+
+两个方向的版本错配都会失败：直接用新版 Spine 打开 3.8.75 的 `.spine` 会提示升级工程（且不可逆），而把 3.8.75 的导出结果直接丢进 Godot 则导入报错。
+
+改完资源后，请把新的 `.spine`（3.8.75）与转换后的 `.skel` / `.atlas`（4.2.x）**成对更新**，不要只更新一边。
+
+### 3. 部分工程脚本为占位文件
+
+以下两个工程的 `src/**.cs` 全部为 **1 字节空文件**：
 
 - `necro-skin-scene-unseenterrain`（8 个）
 - `regent-skin-rosmontis-anairydream`（8 个）
 
-这些工程的 `.pck` 能正常导出（脚本已在排除名单中），但**在编辑器里打开场景时脚本会报错**。要修复就按上文第 1 条自行反编译后覆盖。
+这些工程的 `.pck` 能正常导出（脚本已在排除名单中），但在编辑器里打开场景时脚本会报错。
 
 ---
 
@@ -109,7 +117,6 @@ mods/<模组ID>/<模组ID>.json
 {
   "id": "SilentSkin_Typhon",
   "name": "【静默猎手皮肤】提丰",
-  "author": "星见千夜 @Bilibili",
   "description": "将原版静默猎手模型及部分美术资源替换为《明日方舟》中的提丰。",
   "version": "0.2.0",
   "min_game_version": "0.111.0",
@@ -120,26 +127,26 @@ mods/<模组ID>/<模组ID>.json
 }
 ```
 
-创意工坊发布使用 `.sts2-workshop-uploader/` 工作流（该目录为本地发布配置，未纳入本仓库）。
-
 ---
 
 ## 已知问题
 
-- `silent-skin-typhon` 的 `project.godot` 中 `config/name` 曾误写为 `SilentSkin_Cantabile`（从 Cantabile 工程复制所致），现已修正为 `SilentSkin_Typhon`。
-- Godot 4.4+ 的脚本 UID 在不同工程间可能重复（同名 `.cs` 被多个工程引用）。当前 11 个工程的 `.tscn` 内 UID 与本地 `.cs.uid` **已全部对齐**；若你本地打开时出现 uid mismatch 警告，让编辑器重写一次 UID 即可。
+- Godot 4.4+ 的脚本 UID 在不同工程间可能重复（同名 `.cs` 被多个工程引用）。当前 11 个工程的 `.tscn` 内 UID 与本地 `.cs.uid` 已全部对齐；若本地打开时出现 uid mismatch 警告，让编辑器重写一次 UID 即可。
 
 ---
 
 ## 版权与免责声明
 
-- 角色美术资产版权归 **Hypergryph（鹰角网络） / 《明日方舟》** 所有。
-- 游戏本体程序集、反编译所得 C# 源码版权归 **MegaCrit（《杀戮尖塔 2》）** 所有。
+- 各模组美术素材版权分别归其原作权利方所有：
+  - 《明日方舟》相关素材归鹰角网络所有
+  - 《卡塞尔之门》相关素材归其权利方所有
+  - 奶蛙素材归其原作者所有
+- 游戏本体程序集、反编译所得 C# 源码版权归 MegaCrit 所有。
 - 本仓库为**二次创作与学习交流用途**，不含游戏本体内容，不用于任何商业目的。
-- 如版权方提出异议，将立即删除相关内容。
+- 如相关权利方提出异议，将立即删除相关内容。
 
 ---
 
 ## License
 
-本仓库**不提供开源许可**。代码与美术资源权利归属如上，除作者原创部分外不得再分发或商用。
+本仓库不提供开源许可。代码与美术资源权利归属如上，除作者原创部分外不得再分发或商用。
