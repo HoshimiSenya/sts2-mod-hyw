@@ -1,6 +1,7 @@
-[gd_scene load_steps=2 format=3 uid="uid://vo1ed3hetw4k"]
+[gd_scene load_steps=3 format=3 uid="uid://vo1ed3hetw4k"]
 
 [ext_resource type="Texture2D" uid="uid://kll7fqv6ee13" path="res://animations/character_select/fool/Tocka.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://brx5e3dqwsg28" path="res://animations/character_select/fool/Scene_FlowerGarden.png" id="1_q5ia2"]
 
 [node name="IroncladBg" type="Control"]
 layout_mode = 3
@@ -17,6 +18,15 @@ grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(1.05, 1.05)
 pivot_offset = Vector2(1280, 600)
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = -757.14294
+offset_top = -910.47626
+offset_right = 3082.857
+offset_bottom = 2389.5237
+scale = Vector2(0.72, 0.72)
+texture = ExtResource("1_q5ia2")
 
 [node name="TextureRect" type="TextureRect" parent="."]
 layout_mode = 0

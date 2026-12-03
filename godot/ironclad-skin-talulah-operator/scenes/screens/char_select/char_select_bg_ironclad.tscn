@@ -21,10 +21,10 @@ pivot_offset = Vector2(1280, 600)
 
 [node name="TextureRect2" type="TextureRect" parent="."]
 layout_mode = 0
-offset_left = -871.42865
-offset_top = -1251.4287
-offset_right = 3771.0254
-offset_bottom = 2758.2573
+offset_left = -854.0573
+offset_top = -1496.1145
+offset_right = 3788.3967
+offset_bottom = 2513.5715
 scale = Vector2(0.59, 0.59)
 texture = ExtResource("1_txvui")
 
